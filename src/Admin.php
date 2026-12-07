@@ -37,6 +37,7 @@ final class Admin {
 		add_action( 'admin_post_viks_am_session', array( __CLASS__, 'session_action' ) );
 		add_action( 'wp_ajax_viks_am_kb', array( __CLASS__, 'ajax_kb' ) );
 		add_filter( 'plugin_action_links_' . plugin_basename( VIKS_AM_FILE ), array( __CLASS__, 'action_links' ) );
+		MorePlugins::register();
 	}
 
 	/**
@@ -819,6 +820,7 @@ final class Admin {
 			);
 		}
 		echo '</ul></section>';
+		MorePlugins::render();
 	}
 
 	/**

@@ -432,3 +432,13 @@ body:has(.viks-ui) { background: #F5F5F5; }
 .viks-ui-howto a { color: var(--vs-accent-btn); font-weight: 600; }
 .viks-ui-provider[hidden] { display: none; }
 .viks-ui-alert--info .viks-ui-btn { margin-left: 8px; }
+
+/* More free plugins (Overview) */
+.viks-ui-more__list { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 12px 24px; }
+.viks-ui-more__list li { margin: 0; display: flex; flex-direction: column; gap: 2px; }
+.viks-ui-more__list a { color: var(--vs-accent-btn); text-decoration: none; }
+.viks-ui-more__list a:hover { text-decoration: underline; }
+.viks-ui-more__list span { color: var(--vs-text-2); font-size: 13px; line-height: 1.4; }
+.viks-ui-more__foot { margin: 16px 0 0; font-size: 13px; color: var(--vs-text-2); }
+.viks-ui-more__foot a { color: var(--vs-accent-btn); text-decoration: none; }
+.viks-ui-more__foot a:hover { text-decoration: underline; }

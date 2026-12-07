@@ -3,7 +3,7 @@
  * Plugin Name:       Vicsor Viks — AI Site Guide
  * Plugin URI:        https://vicsor.eu/products/viks-ai-manager/
  * Description:       An animated AI guide for your site: a fox that walks across your pages, answers visitors' questions from your own content (through the WordPress AI Client or your own OpenAI or Claude key), points at the right section and leads people to the right page or to your contacts.
- * Version:           0.4.0
+ * Version:           0.4.1
  * Requires at least: 6.5
  * Requires PHP:      7.4
  * Author:            Vicsor
@@ -194,7 +194,7 @@ if ( vicsor_viks_old_copy_active() ) {
 	return;
 }
 
-define( 'VIKS_AM_VERSION', '0.4.0' );
+define( 'VIKS_AM_VERSION', '0.4.1' );
 define( 'VIKS_AM_FILE', __FILE__ );
 define( 'VIKS_AM_DIR', plugin_dir_path( __FILE__ ) );
 define( 'VIKS_AM_URL', plugin_dir_url( __FILE__ ) );

@@ -4,7 +4,7 @@ Tags: ai chat, ai assistant, virtual assistant, site search, claude
 Requires at least: 6.5
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 0.4.0
+Stable tag: 0.4.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -100,6 +100,10 @@ With your own key, the address of the API can be changed for a proxy with the fi
 4. Scenarios: when Viks walks up on his own, what he says and what he points at.
 
 == Changelog ==
+
+= 0.4.1 =
+* New: a short list of the other free Vicsor plugins at the bottom of the Overview, and "Other plugins" / "Rate" links on the Plugins screen. It is static (nothing is loaded from the internet) and hidden when the plugin is shown under another name.
+* Translations: the plugin name, description and the notice about the old copy are translated into all bundled languages.
 
 = 0.4.0 =
 * WordPress AI: on WordPress 7.0+ Viks can answer through the WordPress AI Client. The provider, its key and the model are set once for the whole site in Settings → Connectors. It is the default when no key was saved before; your own ChatGPT or Claude key keeps working as it did.

@@ -2,14 +2,14 @@
 # This file is distributed under the GPLv2 or later.
 msgid ""
 msgstr ""
-"Project-Id-Version: Vicsor Viks — AI Site Guide 0.4.0\n"
+"Project-Id-Version: Vicsor Viks — AI Site Guide 0.4.1\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/vicsor-viks\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-12-03T08:35:16+00:00\n"
+"POT-Creation-Date: 2026-12-07T09:01:42+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: vicsor-viks\n"
@@ -39,779 +39,780 @@ msgstr ""
 msgid "https://vicsor.eu"
 msgstr ""
 
-#: src/Admin.php:53
+#: src/Admin.php:54
 msgid "Overview"
 msgstr ""
 
-#: src/Admin.php:54
+#: src/Admin.php:55
 #: src/Conversations.php:116
 msgid "Conversations"
 msgstr ""
 
-#: src/Admin.php:55
+#: src/Admin.php:56
 msgid "AI & knowledge"
 msgstr ""
 
-#: src/Admin.php:56
+#: src/Admin.php:57
 msgid "Character"
 msgstr ""
 
-#: src/Admin.php:57
-#: src/Admin.php:1240
+#: src/Admin.php:58
+#: src/Admin.php:1242
 msgid "Scenarios"
 msgstr ""
 
-#: src/Admin.php:58
+#: src/Admin.php:59
 msgid "Limits & privacy"
 msgstr ""
 
-#: src/Admin.php:97
+#: src/Admin.php:98
+#: src/MorePlugins.php:40
 msgid "Vicsor Viks"
 msgstr ""
 
-#: src/Admin.php:98
+#: src/Admin.php:99
 msgid "Viks AI"
 msgstr ""
 
-#: src/Admin.php:99
+#: src/Admin.php:100
 msgid "An animated AI guide that walks over your pages, answers from your content and leads visitors to the right page or to you."
 msgstr ""
 
-#: src/Admin.php:176
+#: src/Admin.php:177
 msgid "Settings"
 msgstr ""
 
-#: src/Admin.php:225
+#: src/Admin.php:226
 msgid "Testing…"
 msgstr ""
 
-#: src/Admin.php:226
+#: src/Admin.php:227
 msgid "✓ Connected — the model answered."
 msgstr ""
 
-#: src/Admin.php:227
+#: src/Admin.php:228
 msgid "✗ Failed:"
 msgstr ""
 
-#: src/Admin.php:228
+#: src/Admin.php:229
 msgid "Copied"
 msgstr ""
 
 #. translators: 1: done, 2: total.
-#: src/Admin.php:230
+#: src/Admin.php:231
 #, php-format
 msgid "Reading pages: %1$s of %2$s…"
 msgstr ""
 
 #. translators: %s: pages.
-#: src/Admin.php:232
+#: src/Admin.php:233
 #, php-format
 msgid "✓ Done: %s pages in the knowledge base. Updating the history…"
 msgstr ""
 
-#: src/Admin.php:233
+#: src/Admin.php:234
 msgid "✗ Stopped:"
 msgstr ""
 
 #. translators: 1: daily limit, 2: dollars.
-#: src/Admin.php:235
+#: src/Admin.php:236
 #, php-format
 msgid "Worst case at your limit of %1$s AI answers a day: ≈ %2$s a month."
 msgstr ""
 
-#: src/Admin.php:236
+#: src/Admin.php:237
 msgid "Price unknown for this model — check the pricing page of the provider."
 msgstr ""
 
-#: src/Admin.php:237
-#: src/Admin.php:564
+#: src/Admin.php:238
+#: src/Admin.php:565
 msgid "not available for your key"
 msgstr ""
 
-#: src/Admin.php:239
+#: src/Admin.php:240
 msgid "After some time on the page"
 msgstr ""
 
-#: src/Admin.php:240
+#: src/Admin.php:241
 msgid "When the visitor reads a block"
 msgstr ""
 
-#: src/Admin.php:241
+#: src/Admin.php:242
 msgid "When the visitor is idle"
 msgstr ""
 
-#: src/Admin.php:242
+#: src/Admin.php:243
 msgid "After scrolling part of the page"
 msgstr ""
 
-#: src/Admin.php:243
+#: src/Admin.php:244
 msgid "When the visitor is about to leave"
 msgstr ""
 
-#: src/Admin.php:245
-#: src/Admin.php:1106
+#: src/Admin.php:246
+#: src/Admin.php:1108
 msgid "When"
 msgstr ""
 
-#: src/Admin.php:246
+#: src/Admin.php:247
 msgid "Seconds"
 msgstr ""
 
-#: src/Admin.php:247
+#: src/Admin.php:248
 msgid "Scrolled, %"
 msgstr ""
 
-#: src/Admin.php:248
+#: src/Admin.php:249
 msgid "Only on URLs (regex)"
 msgstr ""
 
-#: src/Admin.php:249
+#: src/Admin.php:250
 msgid "e.g. ^/products/ — empty = every page"
 msgstr ""
 
-#: src/Admin.php:250
+#: src/Admin.php:251
 msgid "Block to watch (CSS selector)"
 msgstr ""
 
-#: src/Admin.php:251
+#: src/Admin.php:252
 msgid "e.g. .pricing — empty = any block"
 msgstr ""
 
-#: src/Admin.php:252
+#: src/Admin.php:253
 msgid "Walk to and point at"
 msgstr ""
 
-#: src/Admin.php:253
+#: src/Admin.php:254
 msgid "Nothing — just talk"
 msgstr ""
 
-#: src/Admin.php:254
+#: src/Admin.php:255
 msgid "The main button of the page"
 msgstr ""
 
-#: src/Admin.php:255
+#: src/Admin.php:256
 msgid "An element (CSS selector)"
 msgstr ""
 
-#: src/Admin.php:256
+#: src/Admin.php:257
 msgid "Viks says"
 msgstr ""
 
-#: src/Admin.php:257
+#: src/Admin.php:258
 msgid "{label} is replaced with the text of the element Viks points at."
 msgstr ""
 
-#: src/Admin.php:258
+#: src/Admin.php:259
 msgid "Quick replies (one per line)"
 msgstr ""
 
-#: src/Admin.php:259
+#: src/Admin.php:260
 msgid "Let the AI write this hint from what the visitor reads"
 msgstr ""
 
-#: src/Admin.php:260
+#: src/Admin.php:261
 msgid "ID"
 msgstr ""
 
-#: src/Admin.php:261
+#: src/Admin.php:262
 msgid "Move up"
 msgstr ""
 
-#: src/Admin.php:262
+#: src/Admin.php:263
 msgid "Move down"
 msgstr ""
 
-#: src/Admin.php:263
+#: src/Admin.php:264
 msgid "Duplicate"
 msgstr ""
 
-#: src/Admin.php:264
+#: src/Admin.php:265
 msgid "Delete"
 msgstr ""
 
-#: src/Admin.php:265
+#: src/Admin.php:266
 msgid "Delete this scenario?"
 msgstr ""
 
-#: src/Admin.php:266
+#: src/Admin.php:267
 msgid "No scenarios yet. Viks will only greet and answer questions."
 msgstr ""
 
-#: src/Admin.php:267
+#: src/Admin.php:268
 msgid "This is not valid JSON."
 msgstr ""
 
-#: src/Admin.php:268
+#: src/Admin.php:269
 msgid "every page"
 msgstr ""
 
-#: src/Admin.php:269
+#: src/Admin.php:270
 msgid "s"
 msgstr ""
 
-#: src/Admin.php:270
+#: src/Admin.php:271
 msgid "main button"
 msgstr ""
 
-#: src/Admin.php:283
-#: src/Admin.php:331
-#: src/Admin.php:357
+#: src/Admin.php:284
+#: src/Admin.php:332
+#: src/Admin.php:358
 msgid "Not allowed."
 msgstr ""
 
-#: src/Admin.php:340
+#: src/Admin.php:341
 msgid "Connect an AI provider in Settings → Connectors first."
 msgstr ""
 
-#: src/Admin.php:340
+#: src/Admin.php:341
 msgid "Save an API key first."
 msgstr ""
 
-#: src/Admin.php:362
+#: src/Admin.php:363
 msgid "No saved key was found."
 msgstr ""
 
-#: src/Admin.php:552
+#: src/Admin.php:553
 msgid "Model"
 msgstr ""
 
-#: src/Admin.php:564
+#: src/Admin.php:565
 msgid "answers"
 msgstr ""
 
-#: src/Admin.php:569
+#: src/Admin.php:570
 msgid "Other"
 msgstr ""
 
-#: src/Admin.php:570
+#: src/Admin.php:571
 msgid "Another model ID…"
 msgstr ""
 
-#: src/Admin.php:576
+#: src/Admin.php:577
 msgid "input"
 msgstr ""
 
-#: src/Admin.php:577
+#: src/Admin.php:578
 msgid "cached input"
 msgstr ""
 
-#: src/Admin.php:578
+#: src/Admin.php:579
 msgid "output"
 msgstr ""
 
-#: src/Admin.php:579
+#: src/Admin.php:580
 msgid "per 1,000 answers"
 msgstr ""
 
 #. translators: 1: date, 2: link.
-#: src/Admin.php:588
+#: src/Admin.php:589
 #, php-format
 msgid "Prices per 1M tokens, Claude standard tier, checked %1$s — %2$s. One answer ≈ 7,000 prompt tokens (about 6,000 of them cached: rules, business facts, site map) + ~150 output tokens; writing the cache costs a little more the first time."
 msgstr ""
 
 #. translators: 1: date, 2: link.
-#: src/Admin.php:590
+#: src/Admin.php:591
 #, php-format
 msgid "Prices per 1M tokens, OpenAI standard tier, checked %1$s — %2$s. One answer ≈ 7,000 prompt tokens (about 6,000 of them cached: rules, business facts, site map) + ~150 output tokens."
 msgstr ""
 
-#: src/Admin.php:592
+#: src/Admin.php:593
 msgid "current prices"
 msgstr ""
 
-#: src/Admin.php:640
+#: src/Admin.php:641
 msgid "Off"
 msgstr ""
 
-#: src/Admin.php:642
+#: src/Admin.php:643
 msgid "Test mode: only admins see Viks"
 msgstr ""
 
-#: src/Admin.php:644
+#: src/Admin.php:645
 msgid "Live for all visitors"
 msgstr ""
 
-#: src/Admin.php:660
-#: src/Admin.php:792
+#: src/Admin.php:661
+#: src/Admin.php:793
 msgid "AI connected"
 msgstr ""
 
-#: src/Admin.php:660
+#: src/Admin.php:661
 msgid "Offline mode"
 msgstr ""
 
-#: src/Admin.php:673
+#: src/Admin.php:674
 msgid "Open the site"
 msgstr ""
 
-#: src/Admin.php:700
+#: src/Admin.php:701
 msgid "✓ Saved"
 msgstr ""
 
-#: src/Admin.php:747
+#: src/Admin.php:748
 msgid "Unsaved changes"
 msgstr ""
 
-#: src/Admin.php:748
+#: src/Admin.php:749
 msgid "Save changes"
 msgstr ""
 
-#: src/Admin.php:768
+#: src/Admin.php:769
 msgid "Status"
 msgstr ""
 
-#: src/Admin.php:768
+#: src/Admin.php:769
 msgid "Turn the guide on and choose who sees it."
 msgstr ""
 
-#: src/Admin.php:770
+#: src/Admin.php:771
 msgid "Show Viks on the site"
 msgstr ""
 
-#: src/Admin.php:770
+#: src/Admin.php:771
 msgid "The fox appears in the top-right corner of every public page."
 msgstr ""
 
-#: src/Admin.php:771
+#: src/Admin.php:772
 msgid "Test mode: only administrators see him"
 msgstr ""
 
-#: src/Admin.php:771
+#: src/Admin.php:772
 msgid "Visitors see nothing and cannot use the chat until you turn this off."
 msgstr ""
 
-#: src/Admin.php:775
+#: src/Admin.php:776
 msgid "Today"
 msgstr ""
 
-#: src/Admin.php:775
+#: src/Admin.php:776
 msgid "AI answers since midnight (UTC)."
 msgstr ""
 
-#: src/Admin.php:777
+#: src/Admin.php:778
 msgid "AI answers"
 msgstr ""
 
-#: src/Admin.php:778
+#: src/Admin.php:779
 msgid "daily limit"
 msgstr ""
 
-#: src/Admin.php:779
+#: src/Admin.php:780
 msgid "chats, 7 days"
 msgstr ""
 
-#: src/Admin.php:780
+#: src/Admin.php:781
 msgid "model"
 msgstr ""
 
 #. translators: %s: error message.
-#: src/Admin.php:784
+#: src/Admin.php:785
 #, php-format
 msgid "Last AI error: %s"
 msgstr ""
 
-#: src/Admin.php:790
+#: src/Admin.php:791
 msgid "Setup checklist"
 msgstr ""
 
-#: src/Admin.php:790
+#: src/Admin.php:791
 msgid "Everything Viks needs to help your visitors."
 msgstr ""
 
-#: src/Admin.php:792
+#: src/Admin.php:793
 msgid "Without it Viks answers by keywords only."
 msgstr ""
 
-#: src/Admin.php:793
+#: src/Admin.php:794
 msgid "Business facts written"
 msgstr ""
 
-#: src/Admin.php:793
+#: src/Admin.php:794
 msgid "Prices, delivery, guarantees — the AI uses only these facts and your pages."
 msgstr ""
 
-#: src/Admin.php:794
+#: src/Admin.php:795
 msgid "Scenarios tuned for your site"
 msgstr ""
 
-#: src/Admin.php:794
+#: src/Admin.php:795
 msgid "The built-in ones work everywhere; your own ones point at your real buttons."
 msgstr ""
 
-#: src/Admin.php:795
+#: src/Admin.php:796
 msgid "Contacts added"
 msgstr ""
 
-#: src/Admin.php:795
+#: src/Admin.php:796
 msgid "When a visitor wants to order or talk to a person, Viks shows these buttons."
 msgstr ""
 
-#: src/Admin.php:796
+#: src/Admin.php:797
 msgid "The site is read"
 msgstr ""
 
-#: src/Admin.php:796
+#: src/Admin.php:797
 msgid "Viks reads your pages once and then knows what each page is about."
 msgstr ""
 
-#: src/Admin.php:797
+#: src/Admin.php:798
 msgid "Visible to visitors"
 msgstr ""
 
-#: src/Admin.php:797
+#: src/Admin.php:798
 msgid "Turn off test mode above when you are happy with him."
 msgstr ""
 
-#: src/Admin.php:818
+#: src/Admin.php:819
 msgid "Set up →"
 msgstr ""
 
-#: src/Admin.php:852
+#: src/Admin.php:854
 msgid "An AI provider is connected in WordPress. Viks uses it, no key is needed here."
 msgstr ""
 
-#: src/Admin.php:852
+#: src/Admin.php:854
 msgid "No AI provider that writes text is connected in WordPress yet. Until then Viks works in offline mode."
 msgstr ""
 
 #. translators: 1: company, 2: model.
-#: src/Admin.php:858
+#: src/Admin.php:860
 #, php-format
 msgid "Last answer: %1$s, %2$s."
 msgstr ""
 
-#: src/Admin.php:863
+#: src/Admin.php:865
 msgid "Open Settings → Connectors"
 msgstr ""
 
-#: src/Admin.php:864
-#: src/Admin.php:894
+#: src/Admin.php:866
+#: src/Admin.php:896
 msgid "Test connection"
 msgstr ""
 
-#: src/Admin.php:867
+#: src/Admin.php:869
 msgid "The provider, its key and the model are managed by WordPress for the whole site. You pay that provider for what is used."
 msgstr ""
 
-#: src/Admin.php:890
+#: src/Admin.php:892
 msgid "Claude API key"
 msgstr ""
 
-#: src/Admin.php:890
+#: src/Admin.php:892
 msgid "OpenAI API key"
 msgstr ""
 
-#: src/Admin.php:892
+#: src/Admin.php:894
 msgid "Saved — leave empty to keep it"
 msgstr ""
 
-#: src/Admin.php:893
-#: src/Admin.php:1161
+#: src/Admin.php:895
+#: src/Admin.php:1163
 msgid "Show"
-msgstr ""
-
-#. translators: %s: plugin name.
-#: src/Admin.php:906
-#, php-format
-msgid "%s on this site already has a Claude key."
 msgstr ""
 
 #. translators: %s: plugin name.
 #: src/Admin.php:908
 #, php-format
+msgid "%s on this site already has a Claude key."
+msgstr ""
+
+#. translators: %s: plugin name.
+#: src/Admin.php:910
+#, php-format
 msgid "%s on this site already has an OpenAI key."
 msgstr ""
 
 #. translators: %s: plugin name.
-#: src/Admin.php:914
+#: src/Admin.php:916
 #, php-format
 msgid "Use the key from %s"
 msgstr ""
 
-#: src/Admin.php:919
+#: src/Admin.php:921
 msgid "Create a key at platform.claude.com → API keys. It stays on your server and is never sent to the browser."
 msgstr ""
 
-#: src/Admin.php:919
+#: src/Admin.php:921
 msgid "Create a key at platform.openai.com → API keys. It stays on your server and is never sent to the browser."
 msgstr ""
 
-#: src/Admin.php:921
+#: src/Admin.php:923
 msgid "Remove the saved key"
 msgstr ""
 
-#: src/Admin.php:925
+#: src/Admin.php:927
 msgid "How to get a Claude API key (5 minutes)"
 msgstr ""
 
-#: src/Admin.php:925
+#: src/Admin.php:927
 msgid "How to get an OpenAI API key (5 minutes)"
 msgstr ""
 
 #. translators: %s: link to platform.claude.com.
-#: src/Admin.php:931
+#: src/Admin.php:933
 #, php-format
 msgid "Open %s and sign in, or create an account with your e-mail or Google account."
 msgstr ""
 
 #. translators: %s: link to the billing page.
-#: src/Admin.php:933
+#: src/Admin.php:935
 #, php-format
 msgid "Add credit on the %s page: the API is paid separately from a Claude subscription. $5 is enough for hundreds of answers."
 msgstr ""
 
 #. translators: %s: link to the billing page.
-#: src/Admin.php:933
-#: src/Admin.php:945
+#: src/Admin.php:935
+#: src/Admin.php:947
 msgid "Billing"
 msgstr ""
 
 #. translators: %s: link to the API keys page.
-#: src/Admin.php:935
+#: src/Admin.php:937
 #, php-format
 msgid "Open %s and click \"Create key\". Name it \"Viks\"."
 msgstr ""
 
 #. translators: %s: link to the API keys page.
-#: src/Admin.php:935
-#: src/Admin.php:947
+#: src/Admin.php:937
+#: src/Admin.php:949
 msgid "API keys"
 msgstr ""
 
-#: src/Admin.php:936
+#: src/Admin.php:938
 msgid "Copy the key (it starts with \"sk-ant-\" and is shown only once), paste it into the field above, click \"Save changes\", then \"Test connection\"."
 msgstr ""
 
 #. translators: %s: link to the limits page.
-#: src/Admin.php:938
+#: src/Admin.php:940
 #, php-format
 msgid "Optional: set a monthly spend limit on the %s page, so the costs can never surprise you."
 msgstr ""
 
 #. translators: %s: link to the limits page.
-#: src/Admin.php:938
-#: src/Admin.php:950
-#: src/Admin.php:1280
+#: src/Admin.php:940
+#: src/Admin.php:952
+#: src/Admin.php:1282
 msgid "Limits"
 msgstr ""
 
 #. translators: %s: link to platform.openai.com.
-#: src/Admin.php:943
+#: src/Admin.php:945
 #, php-format
 msgid "Open %s and sign in, or create a free account with your e-mail or Google account."
 msgstr ""
 
 #. translators: %s: link to the billing page.
-#: src/Admin.php:945
+#: src/Admin.php:947
 #, php-format
 msgid "Add credit on the %s page: the API is paid separately from a ChatGPT subscription. $5 is enough for hundreds of answers."
 msgstr ""
 
 #. translators: %s: link to the API keys page.
-#: src/Admin.php:947
+#: src/Admin.php:949
 #, php-format
 msgid "Open %s and click \"Create new secret key\". Name it \"Viks\" and keep the permissions at \"All\"."
 msgstr ""
 
-#: src/Admin.php:948
+#: src/Admin.php:950
 msgid "Copy the key (it starts with \"sk-\" and is shown only once), paste it into the field above, click \"Save changes\", then \"Test connection\"."
 msgstr ""
 
 #. translators: %s: link to the limits page.
-#: src/Admin.php:950
+#: src/Admin.php:952
 #, php-format
 msgid "Optional: set a monthly budget on the %s page, so the costs can never surprise you."
 msgstr ""
 
-#: src/Admin.php:971
+#: src/Admin.php:973
 msgid "Connection"
 msgstr ""
 
-#: src/Admin.php:971
+#: src/Admin.php:973
 msgid "With a key Viks answers any question and decides himself what to point at."
 msgstr ""
 
-#: src/Admin.php:974
+#: src/Admin.php:976
 msgid "AI provider"
 msgstr ""
 
-#: src/Admin.php:981
+#: src/Admin.php:983
 msgid "WordPress AI uses the provider connected once for the whole site in Settings → Connectors."
 msgstr ""
 
-#: src/Admin.php:983
+#: src/Admin.php:985
 msgid "ChatGPT and Claude work the same way: you pay the provider directly with your own key. Each keeps its own key and model, so you can switch back at any time."
 msgstr ""
 
-#: src/Admin.php:991
+#: src/Admin.php:993
 msgid "Reply language"
 msgstr ""
 
-#: src/Admin.php:993
+#: src/Admin.php:995
 msgid "Always the language of the page"
 msgstr ""
 
-#: src/Admin.php:994
+#: src/Admin.php:996
 msgid "The language the visitor writes in"
 msgstr ""
 
-#: src/Admin.php:996
+#: src/Admin.php:998
 msgid "The page language keeps answers consistent with greetings and hints. With Polylang it is the language of the current page."
 msgstr ""
 
-#: src/Admin.php:1001
+#: src/Admin.php:1003
 msgid "Knowledge"
 msgstr ""
 
-#: src/Admin.php:1001
+#: src/Admin.php:1003
 msgid "What Viks knows. He uses only these facts and your pages — he never invents prices."
 msgstr ""
 
-#: src/Admin.php:1002
+#: src/Admin.php:1004
 msgid "About your business"
 msgstr ""
 
-#: src/Admin.php:1002
+#: src/Admin.php:1004
 msgid "Services, prices, terms, guarantees, who you help, how to order or book. Write in the default language of the site."
 msgstr ""
 
-#: src/Admin.php:1005
+#: src/Admin.php:1007
 msgid "Pages Viks knows about"
 msgstr ""
 
-#: src/Admin.php:1022
+#: src/Admin.php:1024
 msgid "Menus are always included. Products and pages go first; blog posts last (15 newest). Up to 80 entries per language."
 msgstr ""
 
-#: src/Admin.php:1029
+#: src/Admin.php:1031
 msgid "Knowledge base"
 msgstr ""
 
 #. translators: 1: pages, 2: date.
-#: src/Admin.php:1034
+#: src/Admin.php:1036
 #, php-format
 msgid "Viks has read %1$d pages of the site (last full read: %2$s). For each page he keeps a summary, key facts, prices and the other products and services it mentions, so on any block he can talk about everything the block refers to. A page is re-read automatically a minute after you save it."
 msgstr ""
 
-#: src/Admin.php:1036
+#: src/Admin.php:1038
 msgid "Viks has not read the site yet. Read it once: he will open every page, summarize it (with AI: about 1 request per page) and remember prices and mentions of other products and services."
 msgstr ""
 
-#: src/Admin.php:1041
+#: src/Admin.php:1043
 msgid "Rebuild the knowledge base"
 msgstr ""
 
-#: src/Admin.php:1042
+#: src/Admin.php:1044
 msgid "Read only changed pages"
 msgstr ""
 
 #. translators: 1: pages done, 2: all pages, 3: time.
-#: src/Admin.php:1048
+#: src/Admin.php:1050
 #, php-format
 msgid "A build is running or was interrupted: %1$d of %2$d pages (started %3$s)."
 msgstr ""
 
-#: src/Admin.php:1053
+#: src/Admin.php:1055
 msgid "Rebuild: Viks reads every page again and asks the AI for a fresh summary of each (about 1 AI request per page, a few minutes). Changed pages only: pages whose text did not change are skipped, no AI requests for them. Keep this tab open until it finishes."
 msgstr ""
 
-#: src/Admin.php:1055
+#: src/Admin.php:1057
 msgid "Update the knowledge base every night (03:00)"
 msgstr ""
 
-#: src/Admin.php:1055
+#: src/Admin.php:1057
 msgid "Reads only the pages that changed, removes deleted pages and refreshes extra documents. Catches what saving a page does not: theme templates, menus, deleted pages. Only changed pages cost AI requests."
 msgstr ""
 
 #. translators: %s: date and time.
-#: src/Admin.php:1059
+#: src/Admin.php:1061
 #, php-format
 msgid "Next nightly update: %s."
 msgstr ""
 
 #. translators: %d: pages.
-#: src/Admin.php:1065
+#: src/Admin.php:1067
 #, php-format
 msgid "What Viks knows about each page (%d)"
 msgstr ""
 
 #. translators: %d: number of entries.
-#: src/Admin.php:1079
+#: src/Admin.php:1081
 #, php-format
 msgid "What Viks knows now (%d entries)"
 msgstr ""
 
 #. translators: %d: records.
-#: src/Admin.php:1099
+#: src/Admin.php:1101
 #, php-format
 msgid "Build history (%d)"
 msgstr ""
 
-#: src/Admin.php:1101
+#: src/Admin.php:1103
 msgid "No builds recorded yet. The history starts with the next rebuild."
 msgstr ""
 
-#: src/Admin.php:1107
+#: src/Admin.php:1109
 msgid "What"
 msgstr ""
 
-#: src/Admin.php:1108
+#: src/Admin.php:1110
 msgid "Pages"
 msgstr ""
 
-#: src/Admin.php:1109
+#: src/Admin.php:1111
 msgid "Read anew"
 msgstr ""
 
-#: src/Admin.php:1110
+#: src/Admin.php:1112
 msgid "Unchanged"
 msgstr ""
 
-#: src/Admin.php:1111
+#: src/Admin.php:1113
 msgid "Took"
 msgstr ""
 
-#: src/Admin.php:1112
+#: src/Admin.php:1114
 msgid "Result"
 msgstr ""
 
-#: src/Admin.php:1116
+#: src/Admin.php:1118
 msgid "Full rebuild"
 msgstr ""
 
-#: src/Admin.php:1117
+#: src/Admin.php:1119
 msgid "Changed pages"
 msgstr ""
 
-#: src/Admin.php:1118
+#: src/Admin.php:1120
 msgid "Page re-read after saving"
 msgstr ""
 
-#: src/Admin.php:1121
+#: src/Admin.php:1123
 #: src/Conversations.php:250
 msgid "button"
 msgstr ""
 
-#: src/Admin.php:1122
+#: src/Admin.php:1124
 msgid "WP-CLI"
 msgstr ""
 
-#: src/Admin.php:1123
+#: src/Admin.php:1125
 msgid "automatic"
 msgstr ""
 
-#: src/Admin.php:1124
+#: src/Admin.php:1126
 msgid "nightly"
 msgstr ""
 
 #. translators: 1: pages done, 2: all pages.
-#: src/Admin.php:1134
+#: src/Admin.php:1136
 #, php-format
 msgid "interrupted at %1$d of %2$d"
 msgstr ""
 
 #. translators: %d: errors.
-#: src/Admin.php:1137
+#: src/Admin.php:1139
 #, php-format
 msgid "%d error"
 msgid_plural "%d errors"
@@ -819,265 +820,265 @@ msgstr[0] ""
 msgstr[1] ""
 
 #. translators: %d: pages in the knowledge base.
-#: src/Admin.php:1140
+#: src/Admin.php:1142
 #, php-format
 msgid "OK · %d in the base"
 msgstr ""
 
-#: src/Admin.php:1157
+#: src/Admin.php:1159
 msgid "min"
 msgstr ""
 
-#: src/Admin.php:1183
+#: src/Admin.php:1185
 msgid "Personality"
 msgstr ""
 
-#: src/Admin.php:1183
+#: src/Admin.php:1185
 msgid "Texts in the default language of the site."
 msgstr ""
 
-#: src/Admin.php:1183
+#: src/Admin.php:1185
 msgid "How Viks introduces himself."
 msgstr ""
 
-#: src/Admin.php:1184
+#: src/Admin.php:1186
 msgid "Name"
 msgstr ""
 
-#: src/Admin.php:1184
+#: src/Admin.php:1186
 msgid "Shown at the top of the chat. The AI also introduces himself with it."
 msgstr ""
 
-#: src/Admin.php:1185
+#: src/Admin.php:1187
 msgid "Greeting"
 msgstr ""
 
-#: src/Admin.php:1185
+#: src/Admin.php:1187
 msgid "The first message of a visit."
 msgstr ""
 
-#: src/Admin.php:1186
+#: src/Admin.php:1188
 msgid "Quick replies under the greeting"
 msgstr ""
 
-#: src/Admin.php:1186
+#: src/Admin.php:1188
 msgid "One per line, up to 4. A tap sends the text as the visitor's question."
 msgstr ""
 
-#: src/Admin.php:1189
+#: src/Admin.php:1191
 msgid "Look"
 msgstr ""
 
-#: src/Admin.php:1189
+#: src/Admin.php:1191
 msgid "Size and where he appears."
 msgstr ""
 
-#: src/Admin.php:1191
+#: src/Admin.php:1193
 msgid "Size on desktop"
 msgstr ""
 
-#: src/Admin.php:1193
+#: src/Admin.php:1195
 msgid "On phones the fox is two thirds of this and the chat opens as a bottom sheet."
 msgstr ""
 
-#: src/Admin.php:1195
+#: src/Admin.php:1197
 msgid "Show on phones"
 msgstr ""
 
-#: src/Admin.php:1195
+#: src/Admin.php:1197
 msgid "Screens under 640 px."
 msgstr ""
 
-#: src/Admin.php:1198
+#: src/Admin.php:1200
 msgid "Preview"
 msgstr ""
 
-#: src/Admin.php:1199
+#: src/Admin.php:1201
 msgid "Live preview"
 msgstr ""
 
-#: src/Admin.php:1233
+#: src/Admin.php:1235
 msgid "Behaviour"
 msgstr ""
 
-#: src/Admin.php:1233
+#: src/Admin.php:1235
 msgid "Viks never shows more hints than the limit and never interrupts a visitor who is typing. An unanswered hint pauses the next one for 90 s."
 msgstr ""
 
-#: src/Admin.php:1234
+#: src/Admin.php:1236
 msgid "Proactive hints"
 msgstr ""
 
-#: src/Admin.php:1234
+#: src/Admin.php:1236
 msgid "Greets the visitor and follows the scenarios below."
 msgstr ""
 
-#: src/Admin.php:1236
+#: src/Admin.php:1238
 msgid "Greeting after, seconds"
 msgstr ""
 
-#: src/Admin.php:1236
+#: src/Admin.php:1238
 msgid "Once per visit, on the first page."
 msgstr ""
 
-#: src/Admin.php:1237
+#: src/Admin.php:1239
 msgid "Hints per visit"
 msgstr ""
 
-#: src/Admin.php:1237
+#: src/Admin.php:1239
 msgid "After this many Viks only answers when asked."
 msgstr ""
 
-#: src/Admin.php:1240
+#: src/Admin.php:1242
 msgid "When Viks walks up on his own, what he says and what he points at. Checked from top to bottom; each runs once per visit."
 msgstr ""
 
-#: src/Admin.php:1245
+#: src/Admin.php:1247
 msgid "Add scenario"
 msgstr ""
 
-#: src/Admin.php:1248
+#: src/Admin.php:1250
 msgid "Advanced: edit as JSON"
 msgstr ""
 
-#: src/Admin.php:1250
+#: src/Admin.php:1252
 msgid "Apply JSON"
 msgstr ""
 
-#: src/Admin.php:1260
+#: src/Admin.php:1262
 msgid "Contacts"
 msgstr ""
 
-#: src/Admin.php:1260
+#: src/Admin.php:1262
 msgid "Buttons Viks shows when a visitor wants to order, book or talk to a person, and when the message limit is reached."
 msgstr ""
 
-#: src/Admin.php:1262
+#: src/Admin.php:1264
 msgid "Phone"
 msgstr ""
 
-#: src/Admin.php:1262
+#: src/Admin.php:1264
 msgid "Button \"📞 call\". Empty = no button."
 msgstr ""
 
-#: src/Admin.php:1263
+#: src/Admin.php:1265
 msgid "E-mail"
 msgstr ""
 
-#: src/Admin.php:1264
+#: src/Admin.php:1266
 msgid "Messenger link"
 msgstr ""
 
-#: src/Admin.php:1264
+#: src/Admin.php:1266
 msgid "https://wa.me/…, https://t.me/… or viber://…"
 msgstr ""
 
-#: src/Admin.php:1265
+#: src/Admin.php:1267
 #: src/Rest.php:274
 msgid "Contact page"
 msgstr ""
 
-#: src/Admin.php:1268
+#: src/Admin.php:1270
 msgid "Messages per visitor"
 msgstr ""
 
-#: src/Admin.php:1268
+#: src/Admin.php:1270
 msgid "A visitor is one browser. After the limit Viks stops asking the AI and hands the visitor over to you with the contact buttons."
 msgstr ""
 
-#: src/Admin.php:1270
+#: src/Admin.php:1272
 msgid "AI messages per visitor"
 msgstr ""
 
-#: src/Admin.php:1270
+#: src/Admin.php:1272
 msgid "0 = no limit. You can give a visitor a fresh limit any time on the Conversations screen."
 msgstr ""
 
-#: src/Admin.php:1271
+#: src/Admin.php:1273
 msgid "The limit renews every, days"
 msgstr ""
 
-#: src/Admin.php:1271
+#: src/Admin.php:1273
 msgid "Counted from the first message after the previous renewal. 0 = only by hand."
 msgstr ""
 
-#: src/Admin.php:1273
+#: src/Admin.php:1275
 msgid "Message when the limit is reached"
 msgstr ""
 
-#: src/Admin.php:1273
+#: src/Admin.php:1275
 msgid "Shown above the contact buttons."
 msgstr ""
 
-#: src/Admin.php:1276
+#: src/Admin.php:1278
 msgid "Conversation history"
 msgstr ""
 
-#: src/Admin.php:1276
+#: src/Admin.php:1278
 msgid "Keep chats on the server to read them on the Conversations screen: every message with its page and scroll position. Nothing is deleted automatically."
 msgstr ""
 
-#: src/Admin.php:1277
+#: src/Admin.php:1279
 msgid "Save conversations"
 msgstr ""
 
-#: src/Admin.php:1277
+#: src/Admin.php:1279
 msgid "Off = only the message counter of each visitor is stored."
 msgstr ""
 
-#: src/Admin.php:1280
+#: src/Admin.php:1282
 msgid "Protect your AI bill and the site from spam."
 msgstr ""
 
-#: src/Admin.php:1282
+#: src/Admin.php:1284
 msgid "Messages per visitor per hour"
 msgstr ""
 
-#: src/Admin.php:1282
+#: src/Admin.php:1284
 msgid "Counted by an anonymous hash kept for one hour."
 msgstr ""
 
-#: src/Admin.php:1283
+#: src/Admin.php:1285
 msgid "AI answers per day (whole site)"
 msgstr ""
 
-#: src/Admin.php:1283
+#: src/Admin.php:1285
 msgid "Above it Viks answers in offline mode until midnight (UTC)."
 msgstr ""
 
-#: src/Admin.php:1285
+#: src/Admin.php:1287
 msgid "Hide Viks on these paths"
 msgstr ""
 
-#: src/Admin.php:1285
+#: src/Admin.php:1287
 msgid "One per line. Any URL that starts with it (also after a language prefix) has no fox."
 msgstr ""
 
 #. translators: %s: AI company, e.g. "OpenAI (USA)".
-#: src/Admin.php:1291
+#: src/Admin.php:1293
 #, php-format
 msgid "Our site has an AI assistant (Viks). When you write to it, your message, the text of the page you are on and the list of pages you visited are sent to %s to prepare an answer. Do not share personal data in the chat. We store the conversation (messages, the page and the scroll position at which they were written, the browser type) on our server to improve our answers; to have it deleted, write to us. After your first message, your browser keeps a random identifier of the chat. To limit spam, our server keeps an anonymous hash of your IP address and browser for one hour."
 msgstr ""
 
 #. translators: %s: AI company, e.g. "OpenAI (USA)".
-#: src/Admin.php:1294
+#: src/Admin.php:1296
 #, php-format
 msgid "Our site has an AI assistant (Viks). When you write to it, your message, the text of the page you are on and the list of pages you visited during this visit are sent to %s to prepare an answer. Do not share personal data in the chat. The chat history is stored only in your browser until the tab is closed. To limit spam, our server keeps an anonymous hash of your IP address and browser for one hour."
 msgstr ""
 
-#: src/Admin.php:1305
+#: src/Admin.php:1307
 msgid "Privacy policy"
 msgstr ""
 
-#: src/Admin.php:1305
+#: src/Admin.php:1307
 msgid "Add this paragraph to your privacy policy before showing Viks to visitors."
 msgstr ""
 
-#: src/Admin.php:1308
+#: src/Admin.php:1310
 msgid "Copy text"
 msgstr ""
 
-#: src/Admin.php:1310
+#: src/Admin.php:1312
 msgid "Edit the privacy policy page →"
 msgstr ""
 
@@ -1370,6 +1371,70 @@ msgstr ""
 
 #: src/Models.php:98
 msgid "The most capable Claude, 2× the price of Opus. Rarely worth it for a site guide."
+msgstr ""
+
+#: src/MorePlugins.php:56
+msgid "See which AI bots read your site and decide which of them may."
+msgstr ""
+
+#: src/MorePlugins.php:57
+msgid "New posts go to Bluesky and Mastodon automatically."
+msgstr ""
+
+#: src/MorePlugins.php:58
+msgid "A technical audit of your site with an AI action plan."
+msgstr ""
+
+#: src/MorePlugins.php:59
+msgid "An SEO audit of every page with AI tips."
+msgstr ""
+
+#: src/MorePlugins.php:60
+msgid "Win back WooCommerce customers who stopped buying."
+msgstr ""
+
+#: src/MorePlugins.php:61
+msgid "A chat on your site that you answer from Telegram."
+msgstr ""
+
+#: src/MorePlugins.php:62
+msgid "Orders and form entries straight to Notion and Airtable."
+msgstr ""
+
+#: src/MorePlugins.php:63
+msgid "A Pinterest product feed for WooCommerce."
+msgstr ""
+
+#: src/MorePlugins.php:64
+msgid "The TikTok pixel and product feed for WooCommerce."
+msgstr ""
+
+#: src/MorePlugins.php:112
+msgid "Other plugins"
+msgstr ""
+
+#: src/MorePlugins.php:113
+msgid "Rate this plugin on WordPress.org"
+msgstr ""
+
+#: src/MorePlugins.php:113
+msgid "Rate ★★★★★"
+msgstr ""
+
+#: src/MorePlugins.php:127
+msgid "More free plugins from Vicsor"
+msgstr ""
+
+#: src/MorePlugins.php:128
+msgid "The team behind Viks also makes these plugins. Each one has a free version."
+msgstr ""
+
+#: src/MorePlugins.php:137
+msgid "All plugins on vicsor.eu"
+msgstr ""
+
+#: src/MorePlugins.php:138
+msgid "Like Viks? Rate it on WordPress.org"
 msgstr ""
 
 #: src/Offline.php:86
