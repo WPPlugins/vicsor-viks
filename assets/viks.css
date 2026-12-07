@@ -1,0 +1,243 @@
+/* Viks – Animated AI Sales Guide. Lives in a shadow root: nothing here leaks into the theme. */
+:host { all: initial; }
+.vk {
+	--size: 112px;
+	--dir: -1;
+	--pawx: .75;
+	--pawy: .66;
+	--accent: #FF4D00;
+	--accent-text: #C23A00;
+	--ink: #1A1A1A;
+	--ink-2: #525151;
+	--paper: #FFFFFF;
+	--cream: #FFF3EA;
+	font: 14px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+	color: var(--ink);
+}
+.vk *, .vk *::before, .vk *::after { box-sizing: border-box; }
+[hidden] { display: none !important; }
+.vk { transition: opacity .2s; }
+.vk.is-away { opacity: 0; pointer-events: none; }
+.vk.is-away * { pointer-events: none !important; }
+
+/* ---------- the fox ---------- */
+.vk-fox {
+	position: fixed; top: 0; left: 0;
+	width: var(--size); height: var(--size);
+	padding: 0; margin: 0; border: 0; background: none; cursor: pointer;
+	will-change: transform;
+	-webkit-tap-highlight-color: transparent;
+}
+.vk-fox:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; border-radius: 16px; }
+.vk-body { position: absolute; inset: 0; display: block; transform-origin: 50% 100%; }
+.vk-img {
+	display: block; width: 100%; height: 100%;
+	transform: scaleX(var(--dir));
+	transform-origin: 50% 100%;
+	filter: drop-shadow(0 3px 0 rgba(0,0,0,.08));
+	user-select: none; -webkit-user-drag: none; pointer-events: none;
+	animation: vk-breathe 2.8s ease-in-out infinite;
+}
+.vk-shadow {
+	position: absolute; left: 22%; right: 22%; bottom: -2px; height: 9%;
+	background: radial-gradient(closest-side, rgba(0,0,0,.22), rgba(0,0,0,0));
+	border-radius: 50%;
+}
+.vk-fox:hover .vk-body { translate: 0 -4px; transition: translate .15s; }
+
+@keyframes vk-breathe { 0%, 100% { scale: 1 1; } 50% { scale: 1.015 .975; } }
+
+/* walking: JS hops the body, the image squashes */
+.is-walk .vk-img { animation: vk-squash .32s ease-in-out infinite; }
+@keyframes vk-squash { 0%, 100% { scale: 1 1; } 50% { scale: .95 1.05; } }
+
+/* talking */
+.is-talk .vk-img { animation: vk-talk .26s ease-in-out infinite alternate; }
+@keyframes vk-talk { from { scale: 1 1; } to { scale: 1.03 .965; } }
+
+/* thinking: head tilt */
+.is-think .vk-body { animation: vk-think 1.1s ease-in-out infinite; }
+@keyframes vk-think { 0%, 100% { rotate: -4deg; } 50% { rotate: 4deg; } }
+
+/* pointing: lean and jab toward the target, pixel sparks at the paw */
+.is-point .vk-body { animation: vk-jab .8s ease-in-out infinite; }
+@keyframes vk-jab {
+	0%, 100% { translate: 0 0; rotate: 0deg; }
+	50% { translate: calc(var(--dir) * 5px) -4px; rotate: calc(var(--dir) * 5deg); }
+}
+.vk-spark {
+	position: absolute; width: 0; height: 0; display: none;
+	left: calc((.5 + (var(--pawx) - .5) * var(--dir)) * 100%);
+	top: calc(var(--pawy) * 100% - 14%);
+}
+.is-point .vk-spark { display: block; }
+.vk-spark i {
+	position: absolute; width: 6px; height: 6px; background: var(--accent);
+	animation: vk-spark .8s steps(4) infinite;
+}
+.vk-spark i:nth-child(2) { background: #FFB347; animation-delay: .27s; }
+.vk-spark i:nth-child(3) { width: 4px; height: 4px; animation-delay: .53s; }
+@keyframes vk-spark {
+	0% { translate: 0 0; opacity: 1; }
+	100% { translate: calc(var(--dir) * 16px) -18px; opacity: 0; }
+}
+
+/* appearing on a new page */
+.is-pop .vk-body { animation: vk-pop .5s cubic-bezier(.3, 1.6, .5, 1); }
+@keyframes vk-pop { from { scale: .2; opacity: 0; } to { scale: 1; opacity: 1; } }
+
+/* sleeping in the corner */
+.is-sleep .vk-body { scale: .55; transform-origin: 100% 100%; opacity: .9; }
+.is-sleep .vk-img { animation: vk-breathe 4s ease-in-out infinite; }
+.vk-z {
+	position: absolute; right: 4%; top: 6%; display: none;
+	font: 700 22px/1 ui-monospace, Menlo, monospace; color: var(--ink);
+}
+.is-sleep .vk-z { display: block; animation: vk-z 2.4s ease-in-out infinite; }
+@keyframes vk-z { 0% { opacity: 0; translate: 0 6px; } 30% { opacity: 1; } 100% { opacity: 0; translate: 10px -16px; } }
+
+/* ---------- frame-by-frame sprite sheets (--frames frames in a row, 8 for the fox) ---------- */
+.vk-sprite {
+	display: block; width: 100%; height: 100%;
+	background: var(--sheet-idle) 0 0 / calc(var(--size) * var(--frames, 8)) var(--size) no-repeat;
+	image-rendering: pixelated;
+	transform: scaleX(var(--dir));
+	transform-origin: 50% 100%;
+	animation: vk-sheet 1s steps(var(--frames, 8)) infinite;
+}
+@keyframes vk-sheet { from { background-position-x: 0; } to { background-position-x: calc(var(--size) * var(--frames, 8) * -1); } }
+.is-point .vk-sprite { background-image: var(--sheet-point); }
+.is-walk .vk-sprite { animation: vk-sheet .5s steps(var(--frames, 8)) infinite, vk-squash .32s ease-in-out infinite; }
+.is-talk .vk-sprite { animation: vk-sheet .7s steps(var(--frames, 8)) infinite, vk-talk .26s ease-in-out infinite alternate; }
+.is-sleep .vk-sprite { animation-duration: 2.4s; }
+/* the point sheet already jabs, so the body only leans a little */
+.has-sheet.is-point .vk-body { animation: vk-lean 1s ease-in-out infinite; }
+@keyframes vk-lean { 0%, 100% { rotate: 0deg; } 50% { rotate: calc(var(--dir) * 2deg); } }
+
+/* ---------- highlight ring around the target ---------- */
+.vk-ring {
+	position: fixed; top: 0; left: 0; pointer-events: none;
+	border-radius: 14px;
+	box-shadow: 0 0 0 3px var(--accent);
+	animation: vk-ring 1.2s ease-out infinite;
+}
+@keyframes vk-ring {
+	0% { box-shadow: 0 0 0 3px var(--accent), 0 0 0 0 rgba(255, 77, 0, .35); }
+	100% { box-shadow: 0 0 0 3px var(--accent), 0 0 0 14px rgba(255, 77, 0, 0); }
+}
+
+/* ---------- speech bubble + chat ---------- */
+.vk-bubble {
+	position: fixed; top: 0; left: 0;
+	width: 340px; max-height: min(600px, calc(100vh - 24px));
+	display: flex; flex-direction: column;
+	background: var(--paper);
+	border: 2px solid var(--ink);
+	border-radius: 14px;
+	box-shadow: 5px 5px 0 var(--accent);
+	animation: vk-in .18s ease-out;
+}
+@keyframes vk-in { from { opacity: 0; scale: .96; } to { opacity: 1; scale: 1; } }
+.vk-head { display: flex; align-items: center; justify-content: space-between; padding: 8px 8px 4px 14px; }
+.vk-name { font-weight: 700; font-size: 15px; display: inline-flex; align-items: center; gap: 7px; }
+.vk-dot { width: 8px; height: 8px; background: #B5B5B5; display: inline-block; }
+.vk-dot.is-ai { background: #1E9E5A; }
+.vk-x, .vk-hide {
+	border: 0; background: none; cursor: pointer; color: var(--ink-2); font: inherit;
+}
+.vk-x { width: 30px; height: 30px; font-size: 22px; line-height: 1; border-radius: 8px; }
+.vk-x:hover { background: #F2F2F2; }
+.vk-log { overflow-y: auto; padding: 4px 14px; display: flex; flex-direction: column; gap: 8px; min-height: 140px; flex: 1 1 auto; overscroll-behavior: contain; scrollbar-width: thin; scrollbar-color: #D6D6D6 transparent; }
+.vk-log::-webkit-scrollbar { width: 6px; }
+.vk-log::-webkit-scrollbar-thumb { background: #D6D6D6; border-radius: 6px; }
+.vk-bubble.is-big { width: min(460px, calc(100vw - 24px)); height: min(760px, calc(100vh - 24px)); max-height: none; }
+.vk-tools { display: inline-flex; gap: 2px; }
+.vk-big { display: grid; place-items: center; }
+.vk-big[aria-pressed="true"] { color: var(--accent-text); }
+.vk-more {
+	display: none; align-self: center; flex: none; margin: 2px 0;
+	border: 1px dashed #CFCFCF; background: #fff; color: var(--ink-2); border-radius: 999px;
+	padding: 4px 12px; font: 600 12px/1.3 inherit; font-family: inherit; cursor: pointer;
+}
+.vk-more:hover { border-color: var(--accent-text); color: var(--accent-text); }
+.is-compact .vk-more:not([hidden]) { display: block; }
+.vk-msg { padding: 8px 12px; border-radius: 12px; max-width: 92%; white-space: pre-wrap; word-wrap: break-word; }
+.vk-msg--bot { background: var(--cream); align-self: flex-start; border-top-left-radius: 4px; }
+.vk-msg--user { background: var(--ink); color: #fff; align-self: flex-end; border-top-right-radius: 4px; }
+.vk-typing { display: inline-flex; gap: 4px; padding: 12px; }
+.vk-typing i { width: 6px; height: 6px; background: var(--accent); animation: vk-dots 1s steps(2) infinite; }
+.vk-typing i:nth-child(2) { animation-delay: .2s; }
+.vk-typing i:nth-child(3) { animation-delay: .4s; }
+@keyframes vk-dots { 50% { opacity: .2; } }
+.vk-chips { display: flex; flex-wrap: wrap; gap: 6px; padding: 8px 14px 0; flex: none; max-height: 112px; overflow-y: auto; }
+.vk-chips:empty { display: none; }
+.vk-chip {
+	display: inline-block; padding: 6px 12px; border-radius: 999px; cursor: pointer;
+	border: 1.5px solid var(--accent-text); background: #fff; color: var(--accent-text);
+	font: 600 13px/1.3 inherit; font-family: inherit; text-decoration: none;
+}
+.vk-chip:hover, .vk-chip:focus-visible { background: var(--accent-text); color: #fff; outline: none; }
+.vk-chip--link { background: var(--accent-text); color: #fff; }
+.vk-chip--link:hover { background: var(--ink); border-color: var(--ink); }
+.vk-left { margin: 8px 14px 0; padding: 6px 10px; border-radius: 10px; background: #FFF6E5; color: #8A5300; font-size: 12px; font-weight: 600; }
+.vk-left.is-out { background: #FDECEC; color: #9F1F21; }
+.vk-chip--contact { background: #fff; color: var(--ink); border-color: var(--ink); }
+.vk-chip--contact:hover { background: var(--ink); color: #fff; border-color: var(--ink); }
+/* the one main step (plan, demo, brief) — a real button, works with the keyboard and without animation */
+.vk-offer { padding: 10px 14px 0; flex: none; display: flex; flex-direction: column; gap: 8px; }
+.vk-offer:empty { display: none; }
+.vk-primary {
+	display: block; width: 100%; padding: 10px 14px; border: 0; border-radius: 10px; cursor: pointer;
+	background: var(--accent-text); color: #fff; font: 700 14px/1.3 inherit; font-family: inherit;
+	text-align: center; text-decoration: none;
+}
+.vk-primary:hover { background: var(--ink); }
+.vk-primary:focus-visible, .vk-ghost:focus-visible, .vk-restart:focus-visible { outline: 3px solid rgba(255, 77, 0, .45); outline-offset: 2px; }
+.vk-ghost {
+	padding: 9px 12px; border: 1.5px solid var(--ink); border-radius: 10px; cursor: pointer;
+	background: #fff; color: var(--ink); font: 600 13px/1.3 inherit; font-family: inherit;
+}
+.vk-ghost:hover { background: var(--ink); color: #fff; }
+.vk-brief-label { font-size: 12px; font-weight: 600; color: var(--ink-2); }
+.vk-brief {
+	width: 100%; min-height: 96px; max-height: 180px; padding: 8px 10px; resize: vertical;
+	border: 1.5px solid #DCDCDC; border-radius: 10px; font: inherit; color: var(--ink); background: var(--cream);
+}
+.vk-brief:focus { outline: none; border-color: var(--accent-text); box-shadow: 0 0 0 3px rgba(255, 77, 0, .22); background: #fff; }
+.vk-row { display: flex; gap: 6px; }
+.vk-row .vk-primary { flex: 1; }
+.vk-restart { width: 30px; height: 30px; border: 0; background: none; border-radius: 8px; cursor: pointer; color: var(--ink-2); display: grid; place-items: center; }
+.vk-restart:hover { background: #F2F2F2; color: var(--ink); }
+.vk-form { display: flex; gap: 6px; padding: 10px 12px 4px; }
+.vk-input {
+	flex: 1; min-width: 0; height: 38px; padding: 0 12px;
+	border: 1.5px solid #DCDCDC; border-radius: 10px; font: inherit; color: var(--ink); background: #fff;
+}
+.vk-input:focus { outline: none; border-color: var(--accent-text); box-shadow: 0 0 0 3px rgba(255, 77, 0, .22); }
+.vk-send {
+	width: 38px; height: 38px; border: 0; border-radius: 10px; cursor: pointer;
+	background: var(--accent-text); color: #fff; display: grid; place-items: center;
+}
+.vk-send:hover { background: var(--ink); }
+.vk-send:focus-visible, .vk-x:focus-visible, .vk-hide:focus-visible { outline: 3px solid rgba(255, 77, 0, .45); outline-offset: 1px; }
+.vk-hide { align-self: center; font-size: 12px; padding: 2px 8px 8px; text-decoration: underline; text-underline-offset: 2px; }
+
+/* compact speech while pointing: only the latest message, no history */
+.is-compact .vk-log .vk-msg.vk-old { display: none; }
+.is-compact .vk-log { min-height: 0; }
+.is-compact .vk-hide { display: none; }
+
+/* phones: the bubble becomes a bottom sheet above the fox */
+.vk-bubble.is-sheet {
+	top: auto; left: 8px; right: 8px; width: auto;
+	bottom: calc(var(--size) + 18px);
+	max-height: min(62vh, 520px);
+}
+.vk-bubble.is-sheet.is-big {
+	height: auto; max-height: calc(100vh - var(--size) - 40px);
+	transform: none !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.vk *, .vk *::before, .vk *::after { animation: none !important; transition: none !important; }
+}
